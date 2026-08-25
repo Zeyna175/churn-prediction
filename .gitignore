@@ -1,0 +1,28 @@
+# Environnement virtuel
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Données volumineuses (si tu préfères ne pas versionner le CSV)
+# data/raw/*.csv
+
+# Modèle sérialisé (optionnel selon taille)
+# model/*.joblib
+
+# Variables d'environnement
+.env
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
